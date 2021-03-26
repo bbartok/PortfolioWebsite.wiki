@@ -12,9 +12,9 @@ User Stories
 1.8| As a User I want to host a room | High |
 2.1| As a Host I want to be able to choose which movie genre to vote on, so that we may specify which genres appear during the vote | High |
 2.2| As a Host I want to be able to provide a room code to my friends, so that they may join the voting lobby | High |
-2.2| As a Host I want to be able to choose the amount of movies to generate for the vote | High |
-2.3| As a Host I want to be able to designate the minimum and maximum movie rating, so that movies generated are within a certain movie scale | High |
-2.4| As a Host I want to be able to designate which decades the movies are pulled from | High |
+2.3| As a Host I want to be able to choose the amount of movies to generate for the vote | High |
+2.4| As a Host I want to be able to designate the minimum and maximum movie rating, so that movies generated are within a certain movie scale | High |
+2.5| As a Host I want to be able to designate which decades the movies are pulled from | High |
 
 	
 
